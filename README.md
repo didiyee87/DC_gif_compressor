@@ -127,11 +127,3 @@ compressor.find_optimal_compression("input.gif", "output.gif")
 # 批次處理目錄
 compressor.process_directory("./gifs")
 ```
-
-## 📝 授權
-
-MIT License
-
-## 🤝 貢獻
-
-歡迎提交 Issue 和 Pull Request！
